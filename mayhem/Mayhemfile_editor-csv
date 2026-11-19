@@ -1,0 +1,9 @@
+project: savantenvs/IMSProg
+target: editor-csv
+cmds:
+  - cmd: /mayhem/editor_csv_fuzz
+    libfuzzer: true
+    timeout: 30
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/editor-csv/testsuite

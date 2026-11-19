@@ -1,0 +1,2 @@
+Type;Manufacture;IC Name;JEDEC ID;SIZE;Block size;Type HEX;Algorithm;Delay;Extend;EEPROM;EEPROM pages;VCC
+NOPE;X;Y;0x000000;1 K;1;0x00;0x00;0;0x00;0x0000;0x00;3.3 V

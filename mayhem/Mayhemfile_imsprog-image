@@ -1,0 +1,9 @@
+project: savantenvs/IMSProg
+target: imsprog-image
+cmds:
+  - cmd: /mayhem/imsprog_image_fuzz
+    libfuzzer: true
+    timeout: 30
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/imsprog-image/testsuite

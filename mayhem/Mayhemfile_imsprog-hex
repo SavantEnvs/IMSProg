@@ -1,0 +1,9 @@
+project: savantenvs/IMSProg
+target: imsprog-hex
+cmds:
+  - cmd: /mayhem/imsprog_hex_fuzz
+    libfuzzer: true
+    timeout: 30
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/imsprog-hex/testsuite

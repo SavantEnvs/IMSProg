@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/imsprog-fuzz">
+        <file alias="IMSProg.Dat">../../IMSProg_programmer/database/IMSProg.Dat</file>
+    </qresource>
+</RCC>

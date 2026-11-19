@@ -1,0 +1,9 @@
+project: savantenvs/IMSProg
+target: editor-dat
+cmds:
+  - cmd: /mayhem/editor_dat_fuzz
+    libfuzzer: true
+    timeout: 30
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/editor-dat/testsuite
